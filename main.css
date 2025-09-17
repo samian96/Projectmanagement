@@ -1,0 +1,29 @@
+
+table {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid black;
+    padding: .2em .7em;
+    text-align: center;
+}
+.unbold-cell {
+    font-weight: normal;
+}
+section {
+    padding: .2em .7em;
+    text-align: left;
+}
+h3 {
+    text-align: left;
+}
+p {
+    padding: .2em .7em;
+    max-width: 550px;
+}
+#second {
+     border: 1px solid black;
+    padding: .2em .7em;
+    max-width: 500px;
+}
